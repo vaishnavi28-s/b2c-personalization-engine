@@ -4,6 +4,12 @@ An email recommender that picks 6 products per customer for a weekly newsletter.
 
 This is a public rebuild of a next-best-offer system I took to production at Bertelsmann for 12M+ customers. The original code and data are private, so I rebuilt it on the public H&M fashion dataset (31M purchases, 1.4M customers).
 
+## Demo
+
+https://github.com/user-attachments/assets/b58259c3-1c3a-4c70-96a9-96782d1de66d
+
+
+
 ## How it works
 
 1. **Data checks.** Airflow validates the new data before anything runs.
